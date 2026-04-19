@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Local Park Collective - Neighborhood Dog Care</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;family=Caveat:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "terracotta": "#C36A41",
+                        "sage": "#829474",
+                        "sunny": "#F8D677",
+                        "cream": "#FAF7F2",
+                        "bark": "#4A3B33",
+                        "primary": "#C36A41",
+                        "secondary": "#829474",
+                        "accent": "#F8D677",
+                        "background": "#FAF7F2",
+                        "on-background": "#4A3B33"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1.5rem",
+                        "lg": "2.5rem",
+                        "xl": "4rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Quicksand", "sans-serif"],
+                        "body": ["Quicksand", "sans-serif"],
+                        "handwritten": ["Caveat", "cursive"]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Quicksand', sans-serif; }
+        .polaroid {
+            background: white;
+            padding: 1rem 1rem 3rem 1rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transform: rotate(var(--rotation, 0deg));
+            transition: all 0.3s ease;
+        }
+        .polaroid:hover {
+            transform: rotate(0deg) scale(1.02);
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-sunny selection:text-bark overflow-x-hidden">
+<nav class="fixed top-0 w-full z-50 bg-cream/90 backdrop-blur-md border-b border-sage/10 transition-all duration-300">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto tracking-tight">
+<a class="text-2xl font-bold text-terracotta flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-sage" style="font-variation-settings: 'FILL' 1;">park</span>
+            Local Park Collective
+        </a>
+<div class="hidden md:flex items-center gap-8 font-semibold">
+<a class="text-bark/80 hover:text-terracotta transition-colors" href="#about">Our Approach</a>
+<a class="text-bark/80 hover:text-terracotta transition-colors" href="#services">Small Groups</a>
+<a class="text-bark/80 hover:text-terracotta transition-colors" href="#gallery">Meet the Pack</a>
+<a class="text-bark/80 hover:text-terracotta transition-colors" href="#contact">Join Us</a>
+</div>
+<a class="hidden md:inline-flex bg-terracotta text-white px-7 py-3 rounded-full font-bold shadow-lg hover:shadow-xl hover:bg-terracotta/90 transition-all text-sm" href="#contact">
+            Book a Meet &amp; Greet
+        </a>
+<button class="md:hidden text-bark p-2">
+<span class="material-symbols-outlined text-3xl">menu_open</span>
+</button>
+</div>
+</nav>
+<header class="relative pt-32 pb-16 lg:pt-48 lg:pb-24 px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
+<div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+<div class="relative z-10 space-y-8">
+<div class="inline-flex items-center gap-2 bg-sunny/30 text-terracotta px-4 py-1.5 rounded-full font-bold text-sm">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">eco</span>
+                Neighborhood-Grown Care
+            </div>
+<h1 class="text-5xl lg:text-7xl font-bold tracking-tight text-bark leading-[1.1]">
+                Rooted in Your <br/>
+<span class="text-terracotta">Community.</span>
+</h1>
+<p class="text-xl text-bark/70 font-medium max-w-lg leading-relaxed">
+                Expert-led socialization for the neighborhood's best pups. We specialize in small-group dynamics, local park expertise, and the love your dog deserves.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="inline-flex justify-center items-center gap-2 bg-sage text-white px-8 py-4 rounded-full font-bold shadow-md hover:bg-sage/90 transition-all text-lg" href="#contact">
+                    Start Walking
+                    <span class="material-symbols-outlined">pets</span>
+</a>
+<a class="inline-flex justify-center items-center gap-2 bg-sunny text-bark px-8 py-4 rounded-full font-bold hover:bg-sunny/80 transition-colors text-lg" href="#services">
+                    Our Hand-Crafted Treats
+                </a>
+</div>
+<div class="pt-8 flex flex-wrap gap-6 text-sm font-semibold text-bark/60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sage">verified_user</span>
+                    Neighbor Recommended
+                </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sage">bakery_dining</span>
+                    Hand-Crafted Treats
+                </div>
+</div>
+</div>
+<div class="relative flex justify-center lg:justify-end">
+<div class="absolute -inset-10 bg-sunny rounded-full blur-3xl opacity-20 -z-10"></div>
+<div class="relative w-full max-w-lg aspect-square rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white transform -rotate-1">
+<img alt="Mixed breed dog playing in neighborhood" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjPo4vNVGkzkIziSIj6-eiqeYa8CJwCtUwCPgZFOi9PfeDa_GKUfyfr6LQszLED8TiWXiX1l2OkFewxqFkFSuD2-9RWtBWUdOpa9BdVPKvdT4XOnSph7eA5T7sEeqoKL0tE7w1XGsWpFilU-je4tJ7KtzTNVBb_Skv2smV87VZtQbqzbPwMEb1Fuu4u3sQc1bR87bNaKaH4inVqPBTJ8h2_3QPVeXYExMyhH8xIPUWdN5IyCpfEveRxGYcKiZoUs4BRFS9gbSXAK2Q"/>
+<div class="absolute bottom-6 right-6 bg-white/90 backdrop-blur p-4 rounded-2xl shadow-lg border border-cream flex items-center gap-3">
+<div class="bg-sunny p-2 rounded-xl">
+<span class="material-symbols-outlined text-terracotta">volunteer_activism</span>
+</div>
+<span class="font-bold text-bark italic">"Always candid, always fun."</span>
+</div>
+</div>
+</div>
+</div>
+</header>
+<section class="py-24 bg-sage/5 relative" id="services">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-16 space-y-4 max-w-3xl mx-auto">
+<h2 class="text-4xl md:text-5xl font-bold text-bark">Small Groups, Big Hearts</h2>
+<p class="text-lg text-bark/70 font-medium">We believe in neighborhood expertise and focused care. No mass-walking, just real connections in the local parks we know and love.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-10">
+<div class="bg-cream rounded-[2.5rem] p-10 border border-sage/10 shadow-sm hover:shadow-xl transition-all group">
+<div class="w-14 h-14 rounded-2xl bg-sunny/20 flex items-center justify-center text-terracotta mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<h3 class="text-2xl font-bold text-bark mb-4">Small Group Socials</h3>
+<p class="text-bark/70 font-medium leading-relaxed mb-6">
+                    Max 3 dogs per walker. We focus on neighborhood socialization and positive play in local secret spots.
+                </p>
+<div class="text-terracotta font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">restaurant</span>
+                    Includes local organic treats
+                </div>
+</div>
+<div class="bg-cream rounded-[2.5rem] p-10 border border-sage/10 shadow-sm hover:shadow-xl transition-all group">
+<div class="w-14 h-14 rounded-2xl bg-sage/20 flex items-center justify-center text-sage mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">explore</span>
+</div>
+<h3 class="text-2xl font-bold text-bark mb-4">Neighborhood Experts</h3>
+<p class="text-bark/70 font-medium leading-relaxed mb-6">
+                    We know every sniff-worthy corner and the quietest trails. Personalized routes based on your dog's vibe.
+                </p>
+<div class="text-sage font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">location_on</span>
+                    Hyper-local focus
+                </div>
+</div>
+<div class="bg-cream rounded-[2.5rem] p-10 border border-sage/10 shadow-sm hover:shadow-xl transition-all group">
+<div class="w-14 h-14 rounded-2xl bg-terracotta/20 flex items-center justify-center text-terracotta mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">cookie</span>
+</div>
+<h3 class="text-2xl font-bold text-bark mb-4">Hand-Crafted Treats</h3>
+<p class="text-bark/70 font-medium leading-relaxed mb-6">
+                    Small-batch, human-grade treats made right here in the neighborhood. Sweet potato and oat favorites!
+                </p>
+<div class="text-sunny-dark0 font-bold flex items-center gap-2" style="color: #B28E2E">
+<span class="material-symbols-outlined">health_and_safety</span>
+                    100% Organic ingredients
+                </div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-background" id="gallery">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="mb-16">
+<h2 class="text-4xl md:text-5xl font-bold text-bark mb-4">Happy Pups Collective</h2>
+<p class="text-lg text-bark/70 font-medium">Candid snaps from our neighborhood wanderings.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+<div class="space-y-12 pt-8">
+<div class="polaroid" style="--rotation: -2deg">
+<img alt="Mixed breed dog at park" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwObQsNokdqEQfReAg_2xMD-C2nD8WrvoNZy6BdiCgnyq9AYBBXbJMNdVN8EaWoG0hDZ4P1V1EXzicl7JPPQiWwiGuqtwZo7ptUxIvxB3UR73ha9zHeDC77D91AX5ySCemvxFOu0N5mbojLg_gTcpUW05iHq-I1IN9UpCB3GDxnHYoyNxIyvCcNqqu4fvaIqqnmDHZxmOoknj6lgdpTFegGL19fdnZfLW75n2pN8X4hKuFQjCHOUAXqx6Nt_mrgt3J8pEu0uZQFI4V"/>
+<p class="font-handwritten text-2xl text-center pt-4 text-bark/80">Charlie &amp; Luna at Elm Park</p>
+</div>
+<div class="polaroid" style="--rotation: 3deg">
+<img alt="Bulldog mix resting" class="w-full aspect-[4/5] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYhC2-1V8K0_Cl98tNJxmfgt5MhQf0Fv7QKlvFMEMPJXVc-2tqn0YrFp9kiLS1dKRELQpRAjtjiNCzFIKk6O79XmpEkm4d9z6qnIUTkJ28Hj6LiQ1hE760U4K3mbbpNPjUxG-K99tdJ-RO1bWArn7RDYUrFI1QSA5p9ii7meJSdthKaiY_CXriN_qM2tNTKSoB-XltdtLD39jgQUTI5pir4Oyu8uL_VuN-chTn-FwAtZiyjoa7bOiw0M2cq7pPEpULDOFyI6CB30ct"/>
+<p class="font-handwritten text-2xl text-center pt-4 text-bark/80">Rest stop vibes</p>
+</div>
+</div>
+<div class="space-y-12">
+<div class="polaroid" style="--rotation: 1deg">
+<img alt="Scruffy mix dog" class="w-full aspect-video object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMND6YlsXsbsG9dtCVzLT86Xnfuq7pGr8MuKZizZXLOQWpRGUdKAmwBuTgXXCXtb3NBO_783RJwhfPTgg7IOLSzmhk4e58d9imeYpGPE4qKpGdfO4XhCzyqIqAmIv6yWkYauG6dkpuGgSzufbO_lr4dKUfBRCjphtpv07dveIVUxEd1xJDe-eihw7t68YyqI40f0i7FIOcYU2jRgWFL2UWXbe_yD0QUlhMWpsuAbjYuqe1dDEJ9OVSf7yUzMEM3CgmyiavtXbyZN-t"/>
+<p class="font-handwritten text-2xl text-center pt-4 text-bark/80">Benji waiting for treats</p>
+</div>
+<div class="bg-sunny/20 p-10 rounded-[3rem] border-2 border-dashed border-sunny flex flex-col items-center justify-center text-center gap-4">
+<span class="material-symbols-outlined text-5xl text-terracotta">volunteer_activism</span>
+<h4 class="text-xl font-bold">Want your pup here?</h4>
+<p class="text-sm font-medium">We always carry a camera to capture the best unpolished moments.</p>
+</div>
+</div>
+<div class="space-y-12 pt-16">
+<div class="polaroid" style="--rotation: -4deg">
+<img alt="Corgi mix exploration" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBio8qxpMcLs3OwX9k_c2yw25fe7nrvHUogz2VgZWqJnWDChcKS45DMFvzlP0AlNmhZDP9cBVrAcLGypOhYnJJi0gRXLmJAZA08aWtH52FZ8l4QOynWXSPxlh48hjeatznPpR_S0Mm9Fz-R1OD6F6GbC2FKdc9gri9qtEfeIAHxVAv7R6qErHcViBrOc8YS7rAzk6JyMKho26nO9aOtdTGzl-C4fjuC2CF7JXivFLmq1kdEyNZ2sWQ45EZX8yQU9lqr8Iogqy9I8Gu1"/>
+<p class="font-handwritten text-2xl text-center pt-4 text-bark/80">Oak Street exploration!</p>
+</div>
+<div class="polaroid" style="--rotation: 2deg">
+<div class="bg-cream h-64 flex flex-col items-center justify-center p-8 gap-4 border border-bark/5">
+<span class="material-symbols-outlined text-terracotta text-4xl">favorite</span>
+<p class="font-handwritten text-2xl text-center text-bark/70">"The best part of our day."</p>
+<p class="text-xs font-bold uppercase tracking-widest text-sage">— Local Park Collective</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-bark text-cream w-full rounded-t-[4rem] mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center gap-10 px-10 py-16 max-w-7xl mx-auto font-['Quicksand']">
+<div class="flex flex-col items-center md:items-start gap-4">
+<a class="text-2xl font-bold text-sunny flex items-center gap-2" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">park</span>
+                Local Park Collective
+            </a>
+<p class="text-cream/60 max-w-xs text-center md:text-left">An organic, community-focused dog walking group dedicated to happy tails and healthy socialization.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-10">
+<div class="flex flex-col gap-3">
+<span class="font-bold text-sunny">Neighborhoods</span>
+<a class="text-cream/70 hover:text-white transition-colors" href="#">Oak Ridge</a>
+<a class="text-cream/70 hover:text-white transition-colors" href="#">Maple Square</a>
+<a class="text-cream/70 hover:text-white transition-colors" href="#">River Path</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="font-bold text-sunny">Care</span>
+<a class="text-cream/70 hover:text-white transition-colors" href="#">Treat Recipe</a>
+<a class="text-cream/70 hover:text-white transition-colors" href="#">Group Policy</a>
+<a class="text-cream/70 hover:text-white transition-colors" href="#">Safety First</a>
+</div>
+</div>
+<div class="flex gap-4">
+<a class="w-12 h-12 rounded-full bg-cream/10 flex items-center justify-center text-sunny hover:bg-sunny hover:text-bark transition-all" href="#">
+<span class="material-symbols-outlined text-2xl">camera</span>
+</a>
+<a class="w-12 h-12 rounded-full bg-cream/10 flex items-center justify-center text-sunny hover:bg-sunny hover:text-bark transition-all" href="#">
+<span class="material-symbols-outlined text-2xl">mail</span>
+</a>
+</div>
+</div>
+<div class="border-t border-cream/10 py-8 text-center text-cream/40 text-sm">
+        © 2024 Local Park Collective. Made with love for mixed-breeds everywhere.
+    </div>
+</footer>
+
+</body></html>
